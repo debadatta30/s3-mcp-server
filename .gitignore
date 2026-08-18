@@ -1,0 +1,10 @@
+.env
+.claude/
+.venv/
+infra/.venv/
+infra/cdk.out/
+infra/cdk.context.json
+__pycache__/
+*.pyc
+*.stackdump
+.DS_Store
